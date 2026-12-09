@@ -1,0 +1,5 @@
+ValueDemo.java:4: error: value classes are a preview feature and are disabled by default.
+    value record Point(int x, int y) {}
+    ^
+  (use --enable-preview to enable value classes)
+1 error

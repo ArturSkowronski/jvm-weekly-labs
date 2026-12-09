@@ -1,0 +1,27 @@
+== JDK25 -XX:+UseZGC
+   size_t InitialHeapSize                          = 1073741824                                {product} {ergonomic}
+   size_t MaxHeapSize                              = 17179869184                               {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 15461882265                            {manageable} {ergonomic}
+== JDK25 -XX:+UseZGC -XX:+ZAdaptiveHeapSizing
+Unrecognized VM option 'ZAdaptiveHeapSizing'
+Error: Could not create the Java Virtual Machine.
+Error: A fatal exception has occurred. Program will exit.
+== JDK28 -XX:+UseZGC
+   size_t InitialHeapSize                          = 8388608                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 17179869184                               {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 15461882265                            {manageable} {ergonomic}
+== JDK28 -XX:+UseZGC -XX:+ZAdaptiveHeapSizing
+     bool CrashOnOutOfMemoryError                  = false                                     {product} {default}
+     bool DumpReplayDataOnError                    = true                                      {product} {default}
+    ccstr ErrorFile                                =                                           {product} {default}
+     bool ErrorFileToStderr                        = false                                     {product} {default}
+     bool ErrorFileToStdout                        = false                                     {product} {default}
+== JDK28 G1 (dla porownania)
+   size_t InitialHeapSize                          = 8388608                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 17179869184                               {product} {ergonomic}
+== JDK28 -XX:+UseZGC -XX:+ZAdaptiveHeapSizing
+     bool IgnoreUnrecognizedVMOptions              = false                                     {product} {default}
+   size_t InitialHeapSize                          = 2097152                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 68719476736                               {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 0                                      {manageable} {ergonomic}
+     bool ZAdaptiveHeapSizing                      = true                                      {product} {command line}

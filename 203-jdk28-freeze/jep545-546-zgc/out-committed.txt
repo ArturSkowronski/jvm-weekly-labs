@@ -1,0 +1,19 @@
+25.0.2+10-LTS committed=1024.0MB max=16384.0MB
+28-ea+27-2330 committed=8.0MB max=16384.0MB
+28-ea+27-2330 committed=10.0MB max=65536.0MB
+== gc+init JDK28
+[0.005s][info][gc,init] Initializing The Z Garbage Collector
+[0.005s][info][gc,init] Large Page Support: Disabled
+[0.005s][info][gc,init] Min Capacity: 8M
+[0.005s][info][gc,init] Initial Capacity: 8M
+[0.005s][info][gc,init] Max Capacity: 16384M
+[0.005s][info][gc,init] Soft Max Capacity: 14745M
+[0.005s][info][gc,init] Page Size Medium: Range [4M, 32M]
+[0.005s][info][gc,init] Heap Sizing: Fixed
+== gc+init JDK25
+[0.005s][info][gc,init] Initializing The Z Garbage Collector
+[0.006s][info][gc,init] Min Capacity: 8M
+[0.006s][info][gc,init] Initial Capacity: 1024M
+[0.006s][info][gc,init] Max Capacity: 16384M
+[0.006s][info][gc,init] Soft Max Capacity: 14745M
+[0.006s][info][gc,init] GC Workers Max: 5 (dynamic)

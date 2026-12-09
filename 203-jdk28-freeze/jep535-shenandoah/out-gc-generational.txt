@@ -1,0 +1,10 @@
+[0.006s][info][gc] Heuristics ergonomically sets -XX:GCTimeRatio=70
+[0.006s][info][gc] Heuristics ergonomically sets -XX:+ExplicitGCInvokesConcurrent
+[0.006s][info][gc] Heuristics ergonomically sets -XX:+UseCondCardMark
+[0.006s][info][gc] Using Shenandoah
+[0.350s][info][gc] Trigger (Young): Learning. Step 1 of 5, 11464M free, below 11468M threshold
+[0.353s][info][gc] GC(0) Pause Init Mark (Young) 0.043ms
+[0.353s][info][gc] GC(0) Pause Final Mark (Young) 0.036ms
+[0.354s][info][gc] GC(0) Pause Final Roots (Young) 0.001ms
+[0.356s][info][gc] GC(0) Concurrent GC (Young) 4096M->437M(4176M) 6.015ms
+first_round_ms=12.4 total_ms=303.8 committed_MB=4176 sink=20 live=300

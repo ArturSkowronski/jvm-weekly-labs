@@ -1,0 +1,15 @@
+[0.050s][info][gc,init] Mode: generational
+generational total_ms=165.1 gc_cycles=19
+generational total_ms=171.9 gc_cycles=19
+generational total_ms=157.6 gc_cycles=19
+generational total_ms=158.1 gc_cycles=19
+generational total_ms=163.5 gc_cycles=19
+generational total_ms=155.8 gc_cycles=19
+generational total_ms=159.3 gc_cycles=19
+satb total_ms=206.6 gc_cycles=14
+satb total_ms=201.9 gc_cycles=14
+satb total_ms=209.3 gc_cycles=14
+satb total_ms=203.0 gc_cycles=14
+satb total_ms=199.7 gc_cycles=14
+satb total_ms=200.3 gc_cycles=14
+satb total_ms=200.5 gc_cycles=14

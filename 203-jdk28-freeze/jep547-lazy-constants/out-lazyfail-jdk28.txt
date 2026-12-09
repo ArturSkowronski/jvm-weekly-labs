@@ -1,0 +1,4 @@
+get 1: java.util.NoSuchElementException: Unable to access the constant because java.lang.IllegalStateException was thrown at initial computation | cause: java.lang.IllegalStateException: db down
+get 2: java.util.NoSuchElementException: Unable to access the constant because java.lang.IllegalStateException was thrown at initial computation | cause: null
+supplier calls: 1, toString: jdk.internal.lang.LazyConstantImpl@6eda5c9[failed with=java.lang.IllegalStateException]
+null: java.util.NoSuchElementException: Unable to access the constant because java.lang.NullPointerException was thrown at initial computation

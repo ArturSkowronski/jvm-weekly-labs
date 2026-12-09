@@ -1,0 +1,11 @@
+### jcmd GC.class_histogram, Hist.java, N=1 000 000, JDK 28 EA build 27 --enable-preview, domyslne flagi
+== value
+ num     #instances         #bytes  class name (module)
+   1:       1000001       24000024  Hist$VPoint
+   2:             1        4000016  [LHist$VPoint;
+ 191:             1             40  java.lang.NullPointerException (java.base@28-ea)
+== identity
+ num     #instances         #bytes  class name (module)
+   1:       1000000       16000000  Hist$RPoint
+   2:             1        4000016  [LHist$RPoint;
+ 191:             1             40  java.lang.NullPointerException (java.base@28-ea)

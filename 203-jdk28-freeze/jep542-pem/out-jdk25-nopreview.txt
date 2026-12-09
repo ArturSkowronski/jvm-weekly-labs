@@ -1,0 +1,23 @@
+Pem.java:8: error: PEMDecoder is a preview API and is disabled by default.
+        var dec = PEMDecoder.of();
+                  ^
+  (use --enable-preview to enable preview APIs)
+Pem.java:15: error: cannot find symbol
+        BinaryEncodable any = dec.decode(Files.readString(Path.of("key-openssl.pem")));
+        ^
+  symbol:   class BinaryEncodable
+  location: class Pem
+Pem.java:30: error: PEMEncoder is a preview API and is disabled by default.
+        String ours = PEMEncoder.of().encodeToString(priv);
+                      ^
+  (use --enable-preview to enable preview APIs)
+Pem.java:35: error: PEMEncoder is a preview API and is disabled by default.
+        String enc = PEMEncoder.of().withEncryption("lab-only".toCharArray()).encodeToString(priv);
+                     ^
+  (use --enable-preview to enable preview APIs)
+Pem.java:37: error: PEMDecoder is a preview API and is disabled by default.
+        PrivateKey back = PEMDecoder.of().withDecryption("lab-only".toCharArray()).decode(enc, PrivateKey.class);
+                          ^
+  (use --enable-preview to enable preview APIs)
+5 errors
+error: compilation failed

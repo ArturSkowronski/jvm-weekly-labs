@@ -1,0 +1,6 @@
+### Committed.java (hello world), max RSS z /usr/bin/time -l, mediana z 5 uruchomien, MB
+JDK 25, G1                   47
+JDK 25, ZGC                  47   (committed heap na starcie 1024 MB)
+JDK 28 EA, G1                50
+JDK 28 EA, ZGC               57   (committed heap na starcie 8 MB)
+JDK 28 EA, ZGC + adaptive    82   (committed heap na starcie 10 MB)

@@ -1,0 +1,8 @@
+### JDK 28 EA build 27, --enable-preview, ParallelGC, -Xmx4g, N=10000000, mediana nie dotyczy (pojedynczy przebieg na typ, deterministyczny układ)
+int       n=10000000 bytes_per_elem=4.0 hasIdentity(elem)=-
+VPoint    n=10000000 bytes_per_elem=28.3 hasIdentity(elem)=false
+RPoint    n=10000000 bytes_per_elem=20.1 hasIdentity(elem)=true
+VShort    n=10000000 bytes_per_elem=8.1 hasIdentity(elem)=false
+RShort    n=10000000 bytes_per_elem=20.1 hasIdentity(elem)=true
+Integer   n=10000000 bytes_per_elem=8.1 hasIdentity(elem)=false
+LocalDate n=10000000 bytes_per_elem=8.1 hasIdentity(elem)=false

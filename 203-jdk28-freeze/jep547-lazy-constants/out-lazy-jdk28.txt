@@ -1,0 +1,8 @@
+before get: jdk.internal.lang.LazyConstantImpl@3bf7ca37[computing function=Lazy$$Lambda/0x00001ffc01292400@79079097]
+1000 threads, supplier calls: 1, after get: jdk.internal.lang.LazyConstantImpl@3bf7ca37[loaded]
+null value: NoSuchElementException
+first get: NoSuchElementException
+second get: NoSuchElementException (supplier calls: 1)
+List.ofLazy size 1000000, computed so far: 0, [999]=998001, computed: 1
+set(): UnsupportedOperationException
+Set.ofLazy contains(json)=true, predicate calls: 1, size=2, predicate calls: 3

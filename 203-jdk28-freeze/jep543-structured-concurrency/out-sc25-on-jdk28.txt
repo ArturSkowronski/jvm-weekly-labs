@@ -1,0 +1,8 @@
+### JDK 28 EA, kod w stylu JDK 25
+Sc25.java:9: error: cannot find symbol
+        } catch (StructuredTaskScope.FailedException e) {
+                                    ^
+  symbol:   class FailedException
+  location: interface StructuredTaskScope
+1 error
+error: compilation failed

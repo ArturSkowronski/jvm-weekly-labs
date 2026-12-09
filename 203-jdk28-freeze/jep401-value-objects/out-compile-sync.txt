@@ -1,0 +1,7 @@
+ValueDemo.java:17: error: unexpected type
+            synchronized (a) { System.out.println("synchronized on value: ok?"); }
+            ^
+  required: identity class
+  found:    Point
+1 error
+error: compilation failed

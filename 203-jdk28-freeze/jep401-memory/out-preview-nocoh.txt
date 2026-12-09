@@ -1,0 +1,5 @@
+### --enable-preview, -XX:-UseCompactObjectHeaders
+VPoint    n=10000000 bytes_per_elem=36.3 hasIdentity(elem)=false
+RPoint    n=10000000 bytes_per_elem=28.3 hasIdentity(elem)=true
+VShort    n=10000000 bytes_per_elem=8.1 hasIdentity(elem)=false
+RShort    n=10000000 bytes_per_elem=20.1 hasIdentity(elem)=true

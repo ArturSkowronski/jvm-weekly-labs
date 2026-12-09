@@ -1,0 +1,10 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+preferred species: Species[Float16, 8, S_128_BIT], lanes: 8, float lanes: 4
+round 0: vector 10.23 ms, scalar 3.80 ms
+round 1: vector 8.63 ms, scalar 0.15 ms
+round 2: vector 4.97 ms, scalar 0.06 ms
+round 37: vector 0.18 ms, scalar 0.05 ms
+round 38: vector 0.18 ms, scalar 0.05 ms
+round 39: vector 0.18 ms, scalar 0.05 ms
+0.1 + 0.5 in Float16 = 0.60009766, 2049 as Float16 = 2048.0
+bytes: short[] 2048 KB vs float[] 4096 KB

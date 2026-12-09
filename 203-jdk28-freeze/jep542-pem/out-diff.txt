@@ -1,0 +1,5 @@
+### PEMEncoder vs openssl (ten sam klucz EC P-256)
+DER (asn1parse) identyczny: tak
+koniec linii openssl: 0 linii z CR
+koniec linii PEMEncoder: 5 linii z CR (CRLF)
+decode() bez klasy na pliku openssl: KeyPair (zob. out-jdk28.txt)

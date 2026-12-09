@@ -1,0 +1,8 @@
+classes/
+classes-base/
+out/
+*.aot
+*.log
+*.jar
+*.pem
+.DS_Store

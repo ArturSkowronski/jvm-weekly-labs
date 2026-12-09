@@ -1,0 +1,7 @@
+### bez preview, ParallelGC, -Xmx4g, N=10000000
+JDK 28 EA: Integer   n=10000000 bytes_per_elem=20.1
+JDK 28 EA: LocalDate n=10000000 bytes_per_elem=20.1
+JDK 28 EA: RPoint    n=10000000 bytes_per_elem=20.1
+JDK 25:    Integer   n=10000000 bytes_per_elem=20.0
+JDK 25:    LocalDate n=10000000 bytes_per_elem=28.0
+JDK 25:    RPoint    n=10000000 bytes_per_elem=28.0

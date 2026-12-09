@@ -1,0 +1,7 @@
+value   a == b   : true
+record  r1 == r2 : false
+Integer 1996==1996: true
+synchronized on value: IdentityException: Cannot synchronize on an instance of value class ValueDemo$Point
+IdentityHashMap.put: ok
+Objects.hasIdentity(a)  = false
+Objects.hasIdentity(r1) = true

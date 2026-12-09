@@ -1,0 +1,4 @@
+### JDK 28 EA, bez --enable-preview
+28-ea+27-2330
+slow: interrupted after 114 ms
+join threw ExecutionException cause=java.lang.IllegalStateException: boom after 114 ms

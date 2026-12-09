@@ -1,0 +1,8 @@
+### javap JDK 25 (preview API)
+public interface java.util.concurrent.StructuredTaskScope<T, R> extends java.lang.AutoCloseable {
+  public abstract R join() throws java.lang.InterruptedException;
+public final class java.util.concurrent.StructuredTaskScope$FailedException extends java.lang.RuntimeException {
+### javap JDK 28 EA
+public interface java.util.concurrent.StructuredTaskScope<T, R, R_X extends java.lang.Throwable> extends java.lang.AutoCloseable {
+  public abstract R join() throws R_X, java.lang.InterruptedException;
+Error: class not found: java.util.concurrent.StructuredTaskScope$FailedException

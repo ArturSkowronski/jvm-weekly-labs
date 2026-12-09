@@ -1,0 +1,11 @@
+28-ea+27-2330
+private: EC PKCS#8
+decode() bez klasy: java.security.KeyPair
+cert: CN=jvm-weekly-lab
+podpis openssl-key -> weryfikacja: true
+encode == plik openssl: false
+-----BEGIN PRIVATE KEY-----
+-----BEGIN ENCRYPTED PRIVATE KEY-----
+odszyfrowany == oryginał: true
+z komentarzem przed nagłówkiem: X509CertImpl
+cert jako PrivateKey: ClassCastException: Cannot cast sun.security.x509.X509CertImpl to java.security.PrivateKey

@@ -1,0 +1,10 @@
+załadowania z flagą A: 566
+unikalne metody: 476
+w tym z demo.App: 7
+  demo.App$Order::<init>
+  demo.App$Order::amount
+  demo.App$Order::customer
+  demo.App$Order::date
+  demo.App$Order::id
+  demo.App::lambda$main$0
+  demo.App::lambda$main$2

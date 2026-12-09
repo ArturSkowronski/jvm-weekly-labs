@@ -1,0 +1,8 @@
+N=15, mediana czasu procesu w ms (min-max)
+JDK 25, G1                                  40.7  (40.1-43.2)
+JDK 25, ZGC                                 44.8  (43.8-46.1)
+JDK 28 EA, G1                               45.6  (44.9-48.4)
+JDK 28 EA, ZGC                              47.0  (46.6-48.6)
+JDK 28 EA, ZGC + adaptive                   51.4  (50.0-52.9)
+JDK 25, ZGC -Xms8g AlwaysPreTouch          441.6  (436.7-453.3)
+JDK 28 EA, ZGC -Xms8g AlwaysPreTouch       442.8  (438.2-476.7)

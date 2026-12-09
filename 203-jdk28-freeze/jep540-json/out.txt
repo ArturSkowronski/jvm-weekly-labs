@@ -1,0 +1,9 @@
+type of root: JsonObject
+keys: 7
+PARSE {"a":1,"a":2} -> Duplicate member name: "a" was already parsed. Path: "{". Location: line 0, position 7.
+OK    345.6 -> 345.6 asInt -> 345.6 cannot be represented as an int. Path: "". Location: line 0, position 0. asDouble=345.6
+OK    1.8E309 -> 1.8E309 asInt -> 1.8E309 cannot be represented as an int. Path: "". Location: line 0, position 0. asDouble -> 1.8E309 cannot be represented as a double. Path: "". Location: line 0, position 0.
+OK    123.0 -> 123.0 asInt=123 asDouble=123.0
+OK    2147483648 -> 2147483648 asInt -> 2147483648 cannot be represented as an int. Path: "". Location: line 0, position 0. asDouble=2.147483648E9
+PARSE [1, 2, 3,] -> Unexpected value. Expected a JSON Object, Array, String, Number, Boolean, or Null. Path: "[3". Location: line 0, position 9.
+PARSE { // comment\n "a": 1 } -> Expecting a JSON Object member name. Path: "{". Location: line 0, position 2.

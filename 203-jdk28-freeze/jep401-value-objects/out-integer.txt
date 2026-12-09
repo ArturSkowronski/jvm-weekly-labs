@@ -1,0 +1,6 @@
+JDK 28 EA, --enable-preview:
+x == y: true, hasIdentity(x): false
+JDK 28 EA, bez preview:
+x == y: false
+JDK 25 (Temurin 25.0.2):
+x == y: false

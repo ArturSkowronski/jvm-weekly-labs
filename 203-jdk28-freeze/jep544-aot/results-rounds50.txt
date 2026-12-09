@@ -1,0 +1,7 @@
+rounds=50, N=15, mediany w ms
+tryb                                     proces  1. runda  wszystkie
+JDK 25, bez cache                         113.6      31.0       72.2
+JDK 25, cache AOT (JEP 483/515)            90.9      11.9       52.2
+JDK 28 EA, bez cache                      121.3      36.1       78.5
+JDK 28 EA, cache bez kodu                  86.4      13.5       49.2
+JDK 28 EA, cache z kodem (JEP 544)         80.3       6.6       42.6

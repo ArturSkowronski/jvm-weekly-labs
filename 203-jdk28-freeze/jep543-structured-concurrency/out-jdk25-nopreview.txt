@@ -1,0 +1,7 @@
+### JDK 25, bez --enable-preview
+Sc.java:18: error: StructuredTaskScope is a preview API and is disabled by default.
+        try (var scope = StructuredTaskScope.open()) {
+                         ^
+  (use --enable-preview to enable preview APIs)
+1 error
+error: compilation failed

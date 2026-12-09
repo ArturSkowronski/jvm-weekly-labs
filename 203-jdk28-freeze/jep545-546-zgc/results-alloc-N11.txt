@@ -1,0 +1,4 @@
+N=11, mediany: 1. runda ms | caly program ms | committed heap MB na koncu | max RSS MB
+JDK 25, ZGC                     12.4    215.2     3002     2984
+JDK 28 EA, ZGC                  13.4    231.6     3010     3071
+JDK 28 EA, ZGC + adaptive        6.7    100.9     2192     2413
